@@ -1,0 +1,168 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Timetable</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: white;
+        }
+
+        table {
+            width: 85%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            table-layout: fixed;
+            font-size: 15px;
+        }
+
+        th, td {
+            border: 1px solid #d0d0d0;
+            height: 45px;
+            padding: 6px;
+            text-align: center;
+            font-weight: normal;
+        }
+
+        /* Top spreadsheet headings */
+        .column-heading {
+            background-color: white;
+            text-align: center;
+            height: 30px;
+        }
+
+        /* Time headings */
+        .time {
+            background-color: #aaaaaa;
+        }
+
+        /* Day names */
+        .day {
+            background-color: #aaaaaa;
+            width: 15%;
+        }
+
+        /* Subject colors */
+        .python {
+            background-color: #dda2e9;
+        }
+
+        .calculus {
+            background-color: #a9ddf5;
+        }
+
+        .web {
+            background-color: #36a9ed;
+        }
+
+        .edm {
+            background-color: #afa0ca;
+        }
+
+        .beee {
+            background-color: #b5fa72;
+        }
+
+        .english {
+            background-color: #ff914d;
+        }
+
+        .ca {
+            background-color: #ffdc58;
+        }
+
+        .career {
+            background-color: #f49e9e;
+        }
+
+        .empty {
+            background-color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <center>
+        <img src="/static/logo.png" height="100" width="540">
+    </center>
+
+    <table>
+        <tr>
+            <th class="column-heading">A</th>
+            <th class="column-heading">B</th>
+            <th class="column-heading">C</th>
+            <th class="column-heading">D</th>
+            <th class="column-heading">E</th>
+        </tr>
+
+        <tr>
+            <th class="empty"></th>
+            <th class="time">8-10 am</th>
+            <th class="time">10am -12pm</th>
+            <th class="time">1-3 pm</th>
+            <th class="time">3-5 pm</th>
+        </tr>
+
+        <tr>
+            <td class="day">Monday</td>
+            <td class="python">PYTHON</td>
+            <td class="calculus">CALCULUS</td>
+            <td class="empty"></td>
+            <td class="web">WEB</td>
+        </tr>
+
+        <tr>
+            <td class="day">Tuesday</td>
+            <td class="python">PYTHON</td>
+            <td class="edm">EDM</td>
+            <td class="calculus">CALCULUS</td>
+            <td class="empty"></td>
+        </tr>
+
+        <tr>
+            <td class="day">Wednesday</td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="python">PYTHON</td>
+            <td class="beee">BEEE</td>
+        </tr>
+
+        <tr>
+            <td class="day">Thursday</td>
+            <td class="english">ENGLISH</td>
+            <td class="ca">CA</td>
+            <td class="web">WEB</td>
+            <td class="edm">EDM</td>
+        </tr>
+
+        <tr>
+            <td class="day">Friday</td>
+            <td class="english">ENGLISH</td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+        </tr>
+
+        <tr>
+            <td class="day">Saturday</td>
+            <td class="ca">CA</td>
+            <td class="career">CAREER</td>
+            <td class="web">WEB</td>
+            <td class="empty"></td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
+
+
