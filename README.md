@@ -206,7 +206,7 @@ Execute the program using runserver command.
 ## OUTPUT
 ![alt text](<Screenshot 2026-12-02 153204.png>)
 
-![Uploading Screenshot 2026-12-02 161201.png…]()
+<img width="1897" height="701" alt="Screenshot 2026-12-02 161201" src="https://github.com/user-attachments/assets/c09755e6-5899-477d-b10a-573e933071f2" />
 
 
 ## RESULT
