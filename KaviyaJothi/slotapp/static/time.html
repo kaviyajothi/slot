@@ -1,168 +1,177 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weekly Timetable</title>
+
+    <title>Subject Details</title>
 
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: "Times New Roman", serif;
             margin: 0;
-            padding: 20px;
-            background-color: white;
+            padding: 15px;
+            background-color: #f5b6c8;
         }
 
+        /* Logo */
+        .logo {
+            text-align: center;
+            margin: 10px auto 20px;
+        }
+
+        .logo img {
+            height: 100px;
+            width: 540px;
+            max-width: 95%;
+            object-fit: contain;
+        }
+
+        /* Outer table container */
+        .table-container {
+            width: 95%;
+            margin: 15px auto;
+            padding: 8px;
+            border: 7px ridge #777777;
+            background-color: #f5b6c8;
+            box-sizing: border-box;
+        }
+
+        /* Table design */
         table {
-            width: 85%;
-            margin: 20px auto;
-            border-collapse: collapse;
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 8px;
             table-layout: fixed;
-            font-size: 15px;
         }
 
         th, td {
-            border: 1px solid #d0d0d0;
-            height: 45px;
-            padding: 6px;
+            border: 1px solid #b5b5b5;
+            height: 38px;
+            padding: 5px;
             text-align: center;
-            font-weight: normal;
+            font-size: 19px;
+            font-weight: bold;
+            color: black;
         }
 
-        /* Top spreadsheet headings */
-        .column-heading {
-            background-color: white;
-            text-align: center;
-            height: 30px;
+        /* Heading colors */
+        th {
+            background-color: #86e98d;
         }
 
-        /* Time headings */
-        .time {
-            background-color: #aaaaaa;
+        /* Subject row colors */
+        td {
+            background-color: #add8e6;
         }
 
-        /* Day names */
-        .day {
-            background-color: #aaaaaa;
-            width: 15%;
+        /* Column widths */
+        .serial {
+            width: 7%;
         }
 
-        /* Subject colors */
-        .python {
-            background-color: #dda2e9;
+        .code {
+            width: 14%;
         }
 
-        .calculus {
-            background-color: #a9ddf5;
+        .subject {
+            width: 79%;
         }
 
-        .web {
-            background-color: #36a9ed;
-        }
+        /* Responsive design */
+        @media screen and (max-width: 600px) {
+            .table-container {
+                width: 100%;
+                padding: 3px;
+            }
 
-        .edm {
-            background-color: #afa0ca;
-        }
+            table {
+                border-spacing: 4px;
+            }
 
-        .beee {
-            background-color: #b5fa72;
-        }
-
-        .english {
-            background-color: #ff914d;
-        }
-
-        .ca {
-            background-color: #ffdc58;
-        }
-
-        .career {
-            background-color: #f49e9e;
-        }
-
-        .empty {
-            background-color: white;
+            th, td {
+                font-size: 12px;
+                padding: 3px;
+                height: 35px;
+                overflow-wrap: anywhere;
+            }
         }
     </style>
+
 </head>
 
 <body>
 
-    <center>
-        <img src="/static/logo.png" height="100" width="540">
-    </center>
+    <!-- College Logo -->
+    <div class="logo">
+        <img src="/static/logo.png" alt="College Logo">
+    </div>
 
-    <table>
-        <tr>
-            <th class="column-heading">A</th>
-            <th class="column-heading">B</th>
-            <th class="column-heading">C</th>
-            <th class="column-heading">D</th>
-            <th class="column-heading">E</th>
-        </tr>
+    <!-- Subject Details Table -->
+    <div class="table-container">
 
-        <tr>
-            <th class="empty"></th>
-            <th class="time">8-10 am</th>
-            <th class="time">10am -12pm</th>
-            <th class="time">1-3 pm</th>
-            <th class="time">3-5 pm</th>
-        </tr>
+        <table>
 
-        <tr>
-            <td class="day">Monday</td>
-            <td class="python">PYTHON</td>
-            <td class="calculus">CALCULUS</td>
-            <td class="empty"></td>
-            <td class="web">WEB</td>
-        </tr>
+            <tr>
+                <th class="serial">S. No.</th>
+                <th class="code">Subject Code</th>
+                <th class="subject">Subject Name</th>
+            </tr>
 
-        <tr>
-            <td class="day">Tuesday</td>
-            <td class="python">PYTHON</td>
-            <td class="edm">EDM</td>
-            <td class="calculus">CALCULUS</td>
-            <td class="empty"></td>
-        </tr>
+            <tr>
+                <td>1.</td>
+                <td>19AI301</td>
+                <td>PYTHON PROGRAMMING(PYTN)</td>
+            </tr>
 
-        <tr>
-            <td class="day">Wednesday</td>
-            <td class="empty"></td>
-            <td class="empty"></td>
-            <td class="python">PYTHON</td>
-            <td class="beee">BEEE</td>
-        </tr>
+            <tr>
+                <td>2.</td>
+                <td>19AI302</td>
+                <td>ENGINEERING DESIGN AND MODELLING(EDM)</td>
+            </tr>
 
-        <tr>
-            <td class="day">Thursday</td>
-            <td class="english">ENGLISH</td>
-            <td class="ca">CA</td>
-            <td class="web">WEB</td>
-            <td class="edm">EDM</td>
-        </tr>
+            <tr>
+                <td>3.</td>
+                <td>19EE305</td>
+                <td>BASIC ELECTRICAL,ELECTRONICS AND MEASUREMENT ENGINEERING(BEEE)</td>
+            </tr>
 
-        <tr>
-            <td class="day">Friday</td>
-            <td class="english">ENGLISH</td>
-            <td class="empty"></td>
-            <td class="empty"></td>
-            <td class="empty"></td>
-        </tr>
+            <tr>
+                <td>4.</td>
+                <td>19MA201</td>
+                <td>CALCULUS AND MATRIX ALGEBRA(MATHS)</td>
+            </tr>
 
-        <tr>
-            <td class="day">Saturday</td>
-            <td class="ca">CA</td>
-            <td class="career">CAREER</td>
-            <td class="web">WEB</td>
-            <td class="empty"></td>
-        </tr>
+            <tr>
+                <td>5.</td>
+                <td>19CS305</td>
+                <td>COMPUTER ARCHITECTURE(CA)</td>
+            </tr>
 
-    </table>
+            <tr>
+                <td>6.</td>
+                <td>19AI414</td>
+                <td>FUNDAMENTALS OF WEB APPLICATION DEVELOPMENT(WEB)</td>
+            </tr>
+
+            <tr>
+                <td>7.</td>
+                <td>19EN101</td>
+                <td>COMMUNICATIVE ENGLISH(CE)</td>
+            </tr>
+
+            <tr>
+                <td>8.</td>
+                <td>19EY708</td>
+                <td>CAREER DEVELOPMENT SKILLS(CDS)</td>
+            </tr>
+
+        </table>
+
+    </div>
 
 </body>
 </html>
-
 
